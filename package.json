@@ -1,0 +1,28 @@
+{
+  "name": "mileage-microservice",
+  "version": "1.0.0",
+  "description": "Микросервис анализа пробега автомобиля для сайта на Firebase",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mileage",
+    "microservice",
+    "firebase",
+    "car",
+    "rest-api",
+    "nodejs"
+  ],
+  "author": "Denis",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
